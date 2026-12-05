@@ -19,14 +19,9 @@ skills/
 ├── CONTRIBUTING.md        # 贡献与新增 Skill 指南
 ├── .gitignore
 └── skills/
-    └── example-skill/     # 示例 Skill，可直接复制改造
-        ├── SKILL.md
-        ├── scripts/
-        │   └── example.py
-        ├── references/
-        │   └── usage.md
-        └── assets/
-            └── .gitkeep
+    ├── example-skill/     # 示例 Skill，可直接复制改造
+    ├── markdown-exporter/ # Markdown → DOCX/PPTX/PDF 等格式转换
+    └── markdown-toolkit/  # 目录生成、格式转换、格式修复等
 ```
 
 ## 如何使用
@@ -52,6 +47,8 @@ cp -r skills/example-skill ~/.workbuddy/skills/
 | Skill | 说明 | 路径 |
 |-------|------|------|
 | example-skill | 标准 Skill 结构示例，演示 frontmatter、脚本、参考文档的写法 | `skills/example-skill/` |
+| markdown-exporter | 将 Markdown 文本转换为 DOCX、PPTX、XLSX、PDF、PNG、HTML、IPYNB、MD、CSV、JSON、JSONL、XML，并提取代码块为独立文件。依赖 CLI：`pip install md-exporter` | `skills/markdown-exporter/` |
+| markdown-toolkit | Markdown 瑞士军刀：目录生成（代码块感知）、MD↔HTML 转换、格式修复、HTML 剥离、文件合并、YAML frontmatter 校验、孤儿链接查找。YAML 校验需 `pip install pyyaml` | `skills/markdown-toolkit/` |
 
 ## SKILL.md 最小示例
 
